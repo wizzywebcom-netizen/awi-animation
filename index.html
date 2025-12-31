@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WizzyAnime | Stream the Latest Hits</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: #0b0f19; color: #f8fafc; }
+        .glass-nav { background: rgba(11, 15, 25, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #1e293b; }
+        .anime-card { transition: all 0.3s ease; overflow: hidden; position: relative; }
+        .anime-card:hover { transform: translateY(-10px); }
+        .anime-card:hover .play-overlay { opacity: 1; }
+        .play-overlay { background: rgba(0, 0, 0, 0.6); opacity: 0; transition: 0.3s ease; }
+        .gradient-overlay { background: linear-gradient(0deg, #0b0f19 0%, transparent 100%); }
+        .ai-btn { background: #0ea5e9; box-shadow: 0 0 20px rgba(14, 165, 233, 0.5); }
+    </style>
+</head>
+<body class="selection:bg-green-500">
+
+    <nav class="fixed top-0 w-full z-50 glass-nav py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-2xl font-black tracking-tighter text-sky-500">WIZZY<span class="text-green-500">ANIME</span></div>
+        <div class="hidden md:flex flex-1 max-w-md mx-10">
+            <div class="relative w-full">
+                <input type="text" placeholder="Search anime..." class="w-full bg-[#1e293b] border-none rounded-full py-2 px-10 text-sm outline-none focus:ring-2 focus:ring-sky-500">
+                <i class="fas fa-search absolute left-4 top-2.5 text-slate-500 text-xs"></i>
+            </div>
+        </div>
+        <div class="flex items-center gap-6">
+            <a href="#trending" class="text-xs font-bold uppercase tracking-widest hover:text-green-400">Trending</a>
+            <button class="bg-green-500 text-white px-5 py-2 rounded-lg text-xs font-bold hover:bg-green-600 transition">LOGIN</button>
+        </div>
+    </nav>
+
+    <header class="relative h-[80vh] w-full flex items-end">
+        <img src="https://images.alphacoders.com/132/1322228.jpeg" class="absolute inset-0 w-full h-full object-cover" alt="Hero">
+        <div class="absolute inset-0 gradient-overlay"></div>
+        <div class="relative z-10 p-6 md:p-20 max-w-3xl">
+            <span class="bg-green-500 text-white px-3 py-1 rounded text-[10px] font-bold uppercase">Trending Now</span>
+            <h1 class="text-4xl md:text-7xl font-black mt-4 leading-tight">Solo Leveling: <br><span class="text-sky-400">Arise</span></h1>
+            <p class="text-slate-300 mt-6 text-sm md:text-lg leading-relaxed">In a world where hunters must battle deadly monsters to survive, Sung Jinwoo is the weakest. But a mysterious system chose him as its only player.</p>
+            <div class="flex gap-4 mt-8">
+                <button class="bg-sky-500 text-white px-8 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-sky-600 transition">
+                    <i class="fas fa-play"></i> Watch Now
+                </button>
+                <button class="bg-white/10 backdrop-blur-md text-white px-8 py-3 rounded-xl font-bold hover:bg-white/20 transition">
+                    + My List
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="trending" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="flex justify-between items-center mb-10">
+            <h2 class="text-2xl font-bold flex items-center gap-3">
+                <div class="w-2 h-8 bg-green-500 rounded-full"></div>
+                Latest Episodes
+            </h2>
+            <a href="#" class="text-sky-400 text-sm font-bold hover:underline">View All</a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+            <div class="anime-card bg-[#1e293b] rounded-2xl p-2">
+                <div class="relative h-64 rounded-xl overflow-hidden mb-3">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMjA1Y2EyN2ItMjA1Ny00NmViLTg1ZjAtZWE1ZDM0MTEzYzU2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" class="w-full h-full object-cover">
+                    <div class="play-overlay absolute inset-0 flex items-center justify-center">
+                        <i class="fas fa-play text-white text-3xl"></i>
+                    </div>
+                    <span class="absolute top-2 left-2 bg-sky-500 text-[10px] font-bold px-2 py-1 rounded">EP 12</span>
+                </div>
+                <h3 class="font-bold text-sm truncate">Demon Slayer: Infinity Castle</h3>
+                <p class="text-slate-500 text-[10px] mt-1 uppercase tracking-tighter">Action • Fantasy</p>
+            </div>
+
+            <div class="anime-card bg-[#1e293b] rounded-2xl p-2">
+                <div class="relative h-64 rounded-xl overflow-hidden mb-3">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzYtN2ZkYS00YTM1LWI2ZmQtNjU0YjU4OTI5ZDVjXkEyXkFqcGc@._V1_.jpg" class="w-full h-full object-cover">
+                    <div class="play-overlay absolute inset-0 flex items-center justify-center">
+                        <i class="fas fa-play text-white text-3xl"></i>
+                    </div>
+                    <span class="absolute top-2 left-2 bg-green-500 text-[10px] font-bold px-2 py-1 rounded">EP 1072</span>
+                </div>
+                <h3 class="font-bold text-sm truncate">One Piece</h3>
+                <p class="text-slate-500 text-[10px] mt-1 uppercase tracking-tighter">Adventure • Shounen</p>
+            </div>
+
+            <div class="anime-card bg-[#1e293b] rounded-2xl p-2">
+                <div class="relative h-64 rounded-xl overflow-hidden mb-3">
+                    <img src="https://cdn.pixabay.com/photo/2023/12/07/11/04/naruto-8435316_1280.png" class="w-full h-full object-cover">
+                    <div class="play-overlay absolute inset-0 flex items-center justify-center">
+                        <i class="fas fa-play text-white text-3xl"></i>
+                    </div>
+                    <span class="absolute top-2 left-2 bg-sky-500 text-[10px] font-bold px-2 py-1 rounded">S2 EP 05</span>
+                </div>
+                <h3 class="font-bold text-sm truncate">Jujutsu Kaisen</h3>
+                <p class="text-slate-500 text-[10px] mt-1 uppercase tracking-tighter">Supernatural</p>
+            </div>
+            
+            </div>
+    </section>
+
+    <footer class="py-20 border-t border-slate-800 text-center">
+        <p class="text-slate-500 text-sm uppercase tracking-[0.3em] font-bold">Built by Wizzyweb Enugu</p>
+        <div class="mt-4 text-sky-500 flex justify-center gap-6">
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-discord"></i>
+            <i class="fab fa-telegram"></i>
+        </div>
+    </footer>
+
+    <div onclick="toggleChat()" class="fixed bottom-8 right-8 w-14 h-14 ai-btn rounded-full flex items-center justify-center cursor-pointer z-50 text-white">
+        <i class="fas fa-robot"></i>
+    </div>
+
+    <div id="aiChat" class="fixed bottom-24 right-8 w-80 h-96 bg-[#1e293b] rounded-2xl shadow-2xl hidden z-50 flex flex-col border border-sky-500/30">
+        <div class="p-4 bg-sky-500 rounded-t-2xl font-bold flex justify-between">
+            <span>Udom AI Anime Scout</span>
+            <button onclick="toggleChat()">&times;</button>
+        </div>
+        <div id="aiContent" class="flex-1 p-4 overflow-y-auto text-xs space-y-4">
+            <div class="bg-slate-800 p-3 rounded-xl">Ask me for anime recommendations!</div>
+        </div>
+        <div class="p-3 bg-slate-900 rounded-b-2xl">
+            <input id="aiInput" type="text" placeholder="I'm looking for..." class="w-full bg-slate-800 border-none rounded-lg p-2 text-xs text-white">
+        </div>
+    </div>
+
+    <script>
+        function toggleChat() {
+            document.getElementById('aiChat').classList.toggle('hidden');
+        }
+        // Basic AI Logic
+        document.getElementById('aiInput').addEventListener('keypress', function(e) {
+            if(e.key === 'Enter') {
+                const val = this.value;
+                const area = document.getElementById('aiContent');
+                area.innerHTML += `<div class="text-right text-sky-400">Searching for ${val}...</div>`;
+                this.value = '';
+                setTimeout(() => {
+                    area.innerHTML += `<div class="bg-slate-800 p-3 rounded-xl italic text-green-400">Wizzyweb is connecting my Groq brain. Use the search bar for now!</div>`;
+                    area.scrollTop = area.scrollHeight;
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>
